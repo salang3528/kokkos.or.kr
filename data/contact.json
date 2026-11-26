@@ -1,0 +1,26 @@
+{
+    "banner": {
+        "title": "오시는 길",
+        "subtitle": "일동성서교회에 오시는 방법을 안내합니다",
+        "eyebrow": "CONTACT"
+    },
+    "info": {
+        "address": "경기도 포천시 일동면 사리재길 9",
+        "phone": "010-7591-9191",
+        "email": "salang3528@gmail.com",
+        "eyebrow": "Information",
+        "title": "연락처"
+    },
+    "map_url": "https:\/\/kko.to\/SXUqLCV0OM",
+    "worship_summary": "",
+    "extra_html": "",
+    "email_recipient": "salang3528@gmail.com",
+    "form": {
+        "title": "문의하기",
+        "button": "보내기"
+    },
+    "seo": {
+        "title": "오시는 길 | 일동성서교회",
+        "description": ""
+    }
+}

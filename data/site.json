@@ -1,0 +1,64 @@
+{
+    "brand": {
+        "name_ko": "일동성서교회",
+        "name_en": "ILDONG BIBLE CHURCH",
+        "favicon": "images\/favicon.jpg"
+    },
+    "seo": {
+        "default_title": "일동성서교회",
+        "default_description": "경기도 포천시 일동면에 위치한 복음적 독립교회"
+    },
+    "nav": [
+        {
+            "label": "소개",
+            "link": "about.php"
+        },
+        {
+            "label": "예배안내",
+            "link": "worship.php"
+        },
+        {
+            "label": "말씀",
+            "link": "sermons.php"
+        },
+        {
+            "label": "갤러리",
+            "link": "gallery.php"
+        },
+        {
+            "label": "오시는 길",
+            "link": "contact.php"
+        }
+    ],
+    "footer": {
+        "brand": "일동성서교회",
+        "info_html": "경기도 포천시 일동면 사리재길 9<br>(031) 532-3288<br>salang3528@gmail.com",
+        "address": "경기도 포천시 일동면 사리재길 9",
+        "phone": "010-7591-9191",
+        "email": "salang3528@gmail.com",
+        "copyright": "© 2025 일동성서교회 Ildong Bible Church",
+        "show_admin_link": "1"
+    },
+    "social": {
+        "instagram": "",
+        "youtube": "https:\/\/youtube.com\/channel\/UCMCBR8DNIsTXQHA_6ApZpkQ?si=kL893ai7HTGKmlgC",
+        "facebook": ""
+    },
+    "pages": {
+        "sermons": {
+            "eyebrow": "SERMONS",
+            "title": "말씀",
+            "subtitle": "하나님의 말씀으로 세워지는 믿음의 공동체",
+            "audio_eyebrow": "Audio Sermons",
+            "audio_title": "설교 말씀 듣기",
+            "audio_desc": "일동성서교회의 은혜로운 설교 말씀을 언제 어디서든 들으실 수 있습니다.",
+            "weekly_eyebrow": "This Week",
+            "weekly_title": "이번 주 말씀"
+        },
+        "gallery": {
+            "eyebrow": "GALLERY",
+            "title": "교회 행사 갤러리",
+            "subtitle": "함께한 소중한 순간들을 날짜별로 기록합니다."
+        }
+    }
+}

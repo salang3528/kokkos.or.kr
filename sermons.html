@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>말씀 | 일동성서교회</title>
+<meta name="description" content="일동성서교회의 주일 설교 말씀과 은혜로운 공동체의 기록을 나눕니다.">
+<meta property="og:title" content="말씀 | 일동성서교회">
+<meta property="og:description" content="일동성서교회의 주일 설교 말씀과 은혜로운 공동체의 기록">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/favicon.jpg">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">본문 바로가기</a>
+
+<header>
+  <nav class="nav">
+    <a href="index.html" class="brand"><small>ILDONG BIBLE CHURCH</small>일동성서교회</a>
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="about.html">소개</a></li>
+      <li><a href="worship.html">예배안내</a></li>
+      <li><a href="sermons.html">말씀</a></li>
+      <li><a href="contact.html">오시는 길</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<!-- ===== Banner ===== -->
+<section class="page-banner">
+  <div class="eyebrow">SERMONS</div>
+  <h1>말씀</h1>
+  <p class="subtitle">하나님의 말씀으로 세워지는 믿음의 공동체</p>
+</section>
+
+<!-- ===== Featured Verse (월별 특성 자동 변경) ===== -->
+<section class="verse-panel" id="featuredVerseSection">
+  <blockquote id="featuredVerseText">"모든 성경은 하나님의 감동으로 된 것으로 교훈과 책망과<br>바르게 함과 의로 교육하기에 유익하니"</blockquote>
+  <cite id="featuredVerseCite">디모데후서 3:16</cite>
+</section>
+
+<!-- ===== Recent Audio Sermons (MP3) ===== -->
+<section class="fade-in-up">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;">
+      <div class="section-eyebrow">Audio Sermons</div>
+      <h2 class="section-title">설교 말씀 듣기</h2>
+      <p class="section-desc" style="margin:16px auto 0;">일동성서교회의 은혜로운 설교 말씀을 언제 어디서든 들으실 수 있습니다.</p>
+    </div>
+    
+    <div class="audio-sermon-grid" id="sermonsContainer">
+      <div style="text-align:center; padding:40px 0; color:var(--stone); grid-column:1/-1;">
+        설교 말씀을 불러오는 중입니다...
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Weekly Scripture (자동 롤링 서큘레이션) ===== -->
+<section class="bg-dark fade-in-up">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;">
+      <div class="section-eyebrow">This Week</div>
+      <h2 class="section-title on-dark">이번 주 말씀</h2>
+    </div>
+    <div class="scripture-grid" id="weeklyScripturesContainer">
+      <div class="scripture-card">
+        <blockquote>"여호와는 나의 목자시니 내게 부족함이 없으리로다"</blockquote>
+        <cite>시편 23:1</cite>
+      </div>
+      <div class="scripture-card">
+        <blockquote>"항상 기뻐하라 쉬지 말고 기도하라 범사에 감사하라"</blockquote>
+        <cite>데살로니가전서 5:16-18</cite>
+      </div>
+      <div class="scripture-card">
+        <blockquote>"가난한 자를 불쌍히 여기는 것은 여호와께 꾸어 드리는 것이니"</blockquote>
+        <cite>잠언 19:17</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Gallery (그룹별 보기) ===== -->
+<section class="fade-in-up">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;">
+      <div class="section-eyebrow">Gallery</div>
+      <h2 class="section-title">교회 행사 갤러리</h2>
+      <p class="section-desc" style="margin:16px auto 0;">함께한 소중한 순간들을 기록합니다.</p>
+    </div>
+
+    <!-- 그룹 필터 버튼 영역 -->
+    <div class="gallery-filter-nav" id="galleryFilterNav">
+      <!-- JS가 그룹 목록을 보고 동적으로 생성합니다 -->
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-placeholder">사진이 곧 추가됩니다</div>
+      <div class="gallery-placeholder">사진이 곧 추가됩니다</div>
+      <div class="gallery-placeholder">사진이 곧 추가됩니다</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand serif">일동성서교회</div>
+        <p>경기도 포천시 일동면 사리재길 9<br>(031) 532-3288<br>salang3528@gmail.com</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="https://www.youtube.com/watch?v=BFoojaiKViE" aria-label="YouTube" target="_blank" rel="noopener">YT</a>
+          <a href="#" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <a href="about.html">소개</a>
+        <a href="worship.html">예배안내</a>
+        <a href="sermons.html">말씀</a>
+        <a href="contact.html">오시는 길</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:0315323288">(031) 532-3288</a>
+        <a href="mailto:salang3528@gmail.com">salang3528@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 일동성서교회 Ildong Bible Church · <a href="admin.php" style="color:inherit;text-decoration:none;opacity:0.6;">관리자</a></span>
+      <span>경기도 포천시 일동면 사리재길 9</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+// 월별 특성 성구 미리보기
+const monthlyVerses = {
+  1: { text: "보라 내가 새 일을 행하리니 이제 나타낼 것이라", cite: "이사야 43:19 (1월 신년 말씀)" },
+  2: { text: "무엇보다 서로 뜨겁게 사랑할지니 사랑은 허다한 죄를 덮느니라", cite: "베드로전서 4:8 (2월 사랑의 말씀)" },
+  3: { text: "나는 부활이요 생명이니 나를 믿는 자는 죽어도 살겠고", cite: "요한복음 11:25 (3월 고난과 부활)" },
+  4: { text: "그가 여기 계시지 않고 그가 말씀 하시던 대로 살아나셨느니라", cite: "마태복음 28:6 (4월 부활절 말씀)" },
+  5: { text: "네 부모를 공경하라 이것은 약속이 있는 첫 계명이니", cite: "에베소서 6:2 (5월 가정의 달)" },
+  6: { text: "여호와는 나의 목자시니 내게 부족함이 없으리로다", cite: "시편 23:1 (6월 은혜의 말씀)" },
+  7: { text: "너는 마음을 다하여 여호와를 신뢰하고 네 명철을 의지하지 말라", cite: "잠언 3:5 (7월 신뢰의 말씀)" },
+  8: { text: "여호와를 기뻐하는 것이 너희의 힘이니라", cite: "느헤미야 8:10 (8월 기쁨의 말씀)" },
+  9: { text: "눈물을 흘리며 씨를 뿌리는 자는 기쁨으로 거두리로다", cite: "시편 126:5 (9월 결실의 말씀)" },
+  10: { text: "너희는 먼저 그의 나라와 그의 의를 구하라", cite: "마태복음 6:33 (10월 소망의 말씀)" },
+  11: { text: "범사에 감사하라 이것이 그리스도 예수 안에서 너희를 향하신 하나님의 뜻이니라", cite: "데살로니가전서 5:18 (11월 추수감사절)" },
+  12: { text: "지극히 높은 곳에서는 하나님께 영광이요 땅에서는 하나님이 기뻐하신 사람들 중에 평화로다", cite: "누가복음 2:14 (12월 성탄절)" }
+};
+
+const currentMonth = new Date().getMonth() + 1;
+const defaultMonthVerse = monthlyVerses[currentMonth] || monthlyVerses[1];
+
+// 1. 설교 음성 데이터 로드
+fetch('data/sermons.json?v=' + Date.now())
+  .then(res => res.json())
+  .then(sermons => {
+    const container = document.getElementById('sermonsContainer');
+    if (!container) return;
+    if (!sermons || sermons.length === 0) {
+      container.innerHTML = '<div style="text-align:center; padding:40px 0; color:var(--stone); grid-column:1/-1;">등록된 설교 말씀이 없습니다.</div>';
+      return;
+    }
+    container.innerHTML = sermons.map(s => {
+      const audioHtml = s.audio ? `
+        <div class="audio-player-wrapper">
+          <audio controls preload="none">
+            <source src="${s.audio}">
+            브라우저가 오디오 재생을 지원하지 않습니다.
+          </audio>
+        </div>` : '<div style="font-size:12.5px; color:#888; margin-top:8px;">(음성 파일 준비 중)</div>';
+      
+      const scriptureHtml = s.scripture ? `<div class="audio-sermon-scripture">📖 ${s.scripture}</div>` : '';
+      const speakerHtml = s.speaker ? `<span>👤 ${s.speaker}</span>` : '';
+      const summaryText = s.summary || s.description || s.content || '';
+      const summaryHtml = summaryText ? `<p class="audio-sermon-desc">${summaryText}</p>` : '';
+
+      return `
+        <article class="audio-sermon-card">
+          <div class="audio-sermon-meta">
+            <span class="audio-service-badge">${s.service || '주일예배'}</span>
+            <span class="audio-sermon-date">📅 ${s.date || ''}</span>
+            ${speakerHtml}
+          </div>
+          <h3 class="audio-sermon-title">${s.title || ''}</h3>
+          ${scriptureHtml}
+          ${summaryHtml}
+          ${audioHtml}
+        </article>
+      `;
+    }).join('');
+  })
+  .catch(err => console.warn('설교 데이터 로드 실패:', err));
+
+// 2. 대표 성구 및 자동 롤링 성구 카러셀
+fetch('data/notices.json?v=' + Date.now())
+  .then(res => res.json())
+  .then(notices => {
+    const fText = document.getElementById('featuredVerseText');
+    const fCite = document.getElementById('featuredVerseCite');
+    
+    if (notices && notices.featured_verse && notices.featured_verse.text) {
+      if (fText) fText.innerHTML = `"${notices.featured_verse.text}"`;
+      if (fCite) fCite.textContent = notices.featured_verse.cite;
+    } else if (defaultMonthVerse) {
+      if (fText) fText.innerHTML = `"${defaultMonthVerse.text}"`;
+      if (fCite) fCite.textContent = defaultMonthVerse.cite;
+    }
+
+    if (notices && notices.weekly_scriptures && notices.weekly_scriptures.length > 0) {
+      const container = document.getElementById('weeklyScripturesContainer');
+      if (container) {
+        container.innerHTML = notices.weekly_scriptures.map(item => `
+          <div class="scripture-card">
+            <blockquote>"${item.text || ''}"</blockquote>
+            <cite>${item.cite || ''}</cite>
+          </div>
+        `).join('');
+        
+        // 자동 롤링 효과 (성구 강조 바꿈)
+        startScriptureRolling();
+      }
+    }
+  })
+  .catch(() => {
+    const fText = document.getElementById('featuredVerseText');
+    const fCite = document.getElementById('featuredVerseCite');
+    if (defaultMonthVerse) {
+      if (fText) fText.innerHTML = `"${defaultMonthVerse.text}"`;
+      if (fCite) fCite.textContent = defaultMonthVerse.cite;
+    }
+  });
+
+function startScriptureRolling() {
+  const cards = document.querySelectorAll('.scripture-card');
+  if (!cards || cards.length <= 1) return;
+  
+  let currentIdx = 0;
+  setInterval(() => {
+    cards.forEach((card, idx) => {
+      if (idx === currentIdx) {
+        card.style.borderColor = 'var(--ember-soft)';
+        card.style.transform = 'scale(1.03)';
+        card.style.background = 'rgba(201,122,61,0.15)';
+      } else {
+        card.style.borderColor = 'rgba(255,255,255,0.1)';
+        card.style.transform = 'scale(1)';
+        card.style.background = 'rgba(255,255,255,0.06)';
+      }
+    });
+    currentIdx = (currentIdx + 1) % cards.length;
+  }, 4000);
+}
+
+// 3. 갤러리 사진 로드 및 그룹 필터링
+let allGalleryData = [];
+
+function renderGalleryItems(filterGroup) {
+  const grid = document.getElementById('galleryGrid');
+  if (!grid) return;
+
+  const filtered = (filterGroup === 'ALL') 
+    ? allGalleryData 
+    : allGalleryData.filter(item => (item.group || '일반') === filterGroup);
+
+  if (!filtered || filtered.length === 0) {
+    grid.innerHTML = '<div style="text-align:center; padding:40px 0; color:var(--stone); grid-column:1/-1;">해당 그룹에 등록된 사진이 없습니다.</div>';
+    return;
+  }
+
+  grid.innerHTML = filtered.map(photo => {
+    const grpTag = photo.group ? `[${photo.group}] ` : '';
+    return `
+      <div class="gallery-item">
+        <img src="images/gallery/${photo.file}" alt="${photo.title || ''}" loading="lazy">
+        ${photo.title ? `<div class="gallery-caption">${grpTag}${photo.title}</div>` : ''}
+      </div>
+    `;
+  }).join('');
+}
+
+function setupGroupFilters(data) {
+  const nav = document.getElementById('galleryFilterNav');
+  if (!nav) return;
+
+  const groupsSet = new Set();
+  data.forEach(item => {
+    if (item.group) groupsSet.add(item.group);
+  });
+
+  const groups = Array.from(groupsSet);
+  if (groups.length <= 1) {
+    nav.style.display = 'none';
+    return;
+  }
+
+  nav.style.display = 'flex';
+  let navHtml = `<button class="gallery-filter-btn active" onclick="filterGallery(this, 'ALL')">전체보기 (${data.length})</button>`;
+  
+  groups.forEach(grp => {
+    const count = data.filter(i => i.group === grp).length;
+    navHtml += `<button class="gallery-filter-btn" onclick="filterGallery(this, '${grp}')">${grp} (${count})</button>`;
+  });
+
+  nav.innerHTML = navHtml;
+}
+
+function filterGallery(btnEl, groupName) {
+  document.querySelectorAll('.gallery-filter-btn').forEach(b => b.classList.remove('active'));
+  if (btnEl) btnEl.classList.add('active');
+  renderGalleryItems(groupName);
+}
+
+fetch('data/gallery.json?v=' + Date.now())
+  .then(res => res.json())
+  .then(gallery => {
+    const grid = document.getElementById('galleryGrid');
+    if (!grid) return;
+    if (!gallery || gallery.length === 0) {
+      grid.innerHTML =
+        '<div class="gallery-placeholder">사진이 곧 추가됩니다</div>' +
+        '<div class="gallery-placeholder">사진이 곧 추가됩니다</div>' +
+        '<div class="gallery-placeholder">사진이 곧 추가됩니다</div>';
+      return;
+    }
+    allGalleryData = gallery;
+    setupGroupFilters(gallery);
+    renderGalleryItems('ALL');
+  })
+  .catch(err => console.warn('갤러리 로드:', err));
+</script>
+</body>
+</html>
