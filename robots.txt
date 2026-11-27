@@ -3,4 +3,3 @@ Allow: /
 
 # 검색엔진 사이트맵 위치 안내
 Sitemap: http://kokkos.or.kr/sitemap.xml
-Sitemap: http://kokkos.or.kr/sitemap.php
