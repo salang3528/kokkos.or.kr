@@ -5,11 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>일동성서교회 | 하늘에 속한 모든 신령한 복을 구하라</title>
 <meta name="description" content="일동성서교회 — 경기도 포천시 일동면에 위치한 복음적 독립교회. 개혁주의 신학을 따라 말씀 앞에 서고 삶으로 증인 되기를 힘씁니다.">
+<link rel="canonical" href="https://kokkos.or.kr/">
+<meta property="og:site_name" content="일동성서교회">
 <meta property="og:title" content="일동성서교회 | 하늘에 속한 모든 신령한 복을 구하라">
-<meta property="og:description" content="경기도 포천시 일동면에 위치한 복음적 독립교회">
+<meta property="og:description" content="경기도 포천시 일동면에 위치한 복음적 독립교회. 개혁주의 신학을 따라 말씀 앞에 서고 삶으로 증인 되기를 힘씁니다.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://kokkos.or.kr/">
+<meta property="og:image" content="https://kokkos.or.kr/images/favicon.jpg">
 <meta name="naver-site-verification" content="7afbaa9b96c8e1a43849495c715ac32d58dd2eec" />
-<link rel="icon" href="images/favicon.jpg">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="sitemap" type="application/xml" title="사이트맵" href="sitemap.xml">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -25,6 +31,7 @@
       <li><a href="about.html">소개</a></li>
       <li><a href="worship.html">예배안내</a></li>
       <li><a href="sermons.html">말씀</a></li>
+      <li><a href="gallery.html">갤러리</a></li>
       <li><a href="contact.html">오시는 길</a></li>
     </ul>
   </nav>
@@ -43,6 +50,32 @@
   </div>
 </section>
 
+<!-- ===== 2026년 표어 배너 ===== -->
+<section id="motto" class="fade-in-up motto-clean-section">
+  <div class="wrap">
+    <div class="motto-clean-banner">
+      <div class="motto-clean-header">
+        <span class="motto-clean-badge">2026년 일동성서교회 표어</span>
+        <h2 class="motto-clean-title">말씀에 머물고 삶으로 증언하는 교회</h2>
+      </div>
+      <div class="motto-clean-grid">
+        <button type="button" class="motto-poster-frame" onclick="openMottoModal('images/motto_2026.png')" aria-label="2026년 표어 포스터 크게 보기">
+          <img src="images/motto_2026.png" alt="2026년 일동성서교회 표어 포스터" loading="lazy">
+        </button>
+        <div class="motto-scripture-clean-card">
+          <div class="scripture-top-row">
+            <span class="scripture-tag">📜 표어 성구</span>
+            <span class="scripture-cite">요한복음 8:31~32</span>
+          </div>
+          <blockquote class="scripture-clean-text">
+            "그러므로 예수께서 자기를 믿은 유대인들에게 이르시되 너희가 내 말에 거하면 참으로 내 제자가 되고 진리를 알지니 진리가 너희를 자유롭게 하리라"
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== About Preview ===== -->
 <section id="about" class="fade-in-up">
   <div class="wrap">
@@ -52,7 +85,7 @@
     </div>
     <p class="intro-lede">
       매주 드리는 예배와 다양한 공동체 활동을 통해 서로를 격려하고 힘이 되어 주는 교회,
-      <strong>말씀을 배우고 함께 기도하며</strong> 예수 그리스도의 사랑 안에서 더욱 성숙해가는
+      <strong>말씀으로 배우고 함께 기도하며</strong> 예수 그리스도의 사랑 안에서 더욱 성숙해가는
       믿음의 동역자들이 모여 있습니다.
     </p>
     <div class="pillars">
@@ -85,14 +118,9 @@
     </div>
     <div class="schedule">
       <div class="schedule-item dawn">
-        <span class="time">오전 5:00</span>
+        <span class="time">오전 5:30</span>
         <span class="label">새벽기도회</span>
-        <span class="tags">매일 · 말씀과 기도로 여는 하루</span>
-      </div>
-      <div class="schedule-item">
-        <span class="time">오전 9:30</span>
-        <span class="label">주일학교</span>
-        <span class="tags">주일 · 어린이/청소년</span>
+        <span class="tags">(월~금) · 말씀과 기도로 여는 하루</span>
       </div>
       <div class="schedule-item">
         <span class="time">오전 11:00</span>
@@ -100,7 +128,12 @@
         <span class="tags">주일 · 말씀배움</span>
       </div>
       <div class="schedule-item">
-        <span class="time">오후 2:00</span>
+        <span class="time">오후 1:30</span>
+        <span class="label">주일학교</span>
+        <span class="tags">주일 · 어린이 / 청소년</span>
+      </div>
+      <div class="schedule-item">
+        <span class="time">오후 1:30</span>
         <span class="label">주일 오후예배</span>
         <span class="tags">주일 · 기도회 · 전도 · 섬김</span>
       </div>
@@ -108,11 +141,6 @@
         <span class="time">오후 7:30</span>
         <span class="label">수요 기도회</span>
         <span class="tags">수요일</span>
-      </div>
-      <div class="schedule-item">
-        <span class="time">오후 8:30</span>
-        <span class="label">금요 철야예배</span>
-        <span class="tags">금요일</span>
       </div>
     </div>
   </div>
@@ -126,20 +154,29 @@
       <h2 class="section-title">교회 소식 및 공지사항</h2>
     </div>
     <div class="notice-grid" id="homeNoticeContainer">
-      <div style="text-align:center; padding:30px 0; color:var(--stone); grid-column:1/-1;">
-        교회 소식을 불러오는 중입니다...
-      </div>
+      <article class="notice-card">
+        <div class="notice-card-date">📢 2026-11-01</div>
+        <h3 class="notice-card-title">2026년 11월 1일부터 저녁 8시에 다니엘기도회에 참여합니다</h3>
+        <p class="notice-card-content">2026년 다니엘 기도회가 1일부터 21일까지 저녁 8시부터 예배당에서 진행됩니다.</p>
+      </article>
+      <article class="notice-card">
+        <div class="notice-card-date">📢 2026-09-13</div>
+        <h3 class="notice-card-title">환우들을 위한 기도 요청</h3>
+        <p class="notice-card-content">교회 환우들을 위해 함께 기도해 주시기 바랍니다.</p>
+      </article>
+      <article class="notice-card">
+        <div class="notice-card-date">📢 2026-08-01</div>
+        <h3 class="notice-card-title">지역사회 이웃사랑 실천 봉사</h3>
+        <p class="notice-card-content">"가난한 자를 불쌍히 여기는 것은 여호와께 꾸어 드리는 것이니" 말씀에 따라 지역 사회 어르신들을 위한 반찬 나눔 봉사가 있었습니다.</p>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- ===== Verse (Monthly / Seasonal) ===== -->
 <section class="verse-panel fade-in-up" id="verse">
-  <blockquote id="homeVerseText">
-    "가난한 자를 불쌍히 여기는 것은 여호와께 꾸어 드리는 것이니<br>
-    그의 선행을 그에게 갚아 주시리라"
-  </blockquote>
-  <cite id="homeVerseCite">잠언 19장 17절</cite>
+  <blockquote id="homeVerseText">"모든 성경은 하나님의 감동으로 된 것으로 교훈과 책망과 바르게 함과 의로 교육하기에 유익하니"</blockquote>
+  <cite id="homeVerseCite">디모데후서 3:16</cite>
 </section>
 
 <!-- ===== Pastor ===== -->
@@ -163,17 +200,23 @@
 </section>
 </main>
 
+<!-- 표어 포스터 크게 보기 모달 -->
+<div id="mottoModal" class="gallery-lightbox" onclick="closeMottoModal()" role="dialog" aria-modal="true" aria-label="2026년 표어 포스터 확대 보기">
+  <div class="gallery-lightbox-content" onclick="event.stopPropagation()">
+    <button type="button" class="gallery-lightbox-close" onclick="closeMottoModal()" aria-label="닫기">&times;</button>
+    <img id="mottoModalImg" class="gallery-lightbox-img" src="images/motto_2026.png" alt="2026년 표어 포스터">
+  </div>
+</div>
+
 <!-- ===== Footer ===== -->
 <footer id="contact">
   <div class="wrap">
     <div class="footer-grid">
       <div>
         <div class="footer-brand serif">일동성서교회</div>
-        <p>경기도 포천시 일동면 사리재길 9<br>(031) 532-3288<br>salang3528@gmail.com</p>
+        <p>경기도 포천시 일동면 사리재길 9<br>(031) 532-3328<br>salang3528@gmail.com</p>
         <div class="social-row">
-          <a href="#" aria-label="Instagram">IG</a>
-          <a href="https://www.youtube.com/watch?v=BFoojaiKViE" aria-label="YouTube" target="_blank" rel="noopener">YT</a>
-          <a href="#" aria-label="Facebook">FB</a>
+          <a href="https://youtube.com/channel/UCMCBR8DNIsTXQHA_6ApZpkQ" aria-label="일동성서교회 YouTube 채널" target="_blank" rel="noopener noreferrer">YT</a>
         </div>
       </div>
       <div class="footer-col">
@@ -181,16 +224,18 @@
         <a href="about.html">소개</a>
         <a href="worship.html">예배안내</a>
         <a href="sermons.html">말씀</a>
+        <a href="gallery.html">갤러리</a>
         <a href="contact.html">오시는 길</a>
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
-        <a href="tel:0315323288">(031) 532-3288</a>
+        <a href="tel:0315323328">☎ (031) 532-3328</a>
         <a href="mailto:salang3528@gmail.com">salang3528@gmail.com</a>
+        <a href="sitemap.xml">사이트맵</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2025 일동성서교회 Ildong Bible Church · <a href="admin.php" style="color:inherit;text-decoration:none;opacity:0.6;">관리자</a></span>
+      <span>© 2026 일동성서교회 Ildong Bible Church</span>
       <span>경기도 포천시 일동면 사리재길 9</span>
     </div>
   </div>
@@ -198,27 +243,56 @@
 
 <script src="js/main.js"></script>
 <script>
-// 1. 공지사항 로드
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function openMottoModal(imgSrc) {
+  const modal = document.getElementById('mottoModal');
+  const img = document.getElementById('mottoModalImg');
+  if (!modal || !img) return;
+  img.src = imgSrc;
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeMottoModal() {
+  const modal = document.getElementById('mottoModal');
+  if (!modal) return;
+  modal.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeMottoModal();
+});
+
+// 1. 공지사항 최신 JSON 동기화
 fetch('data/announcements.json?v=' + Date.now())
-  .then(res => res.json())
+  .then(res => res.ok ? res.json() : Promise.reject(res.status))
   .then(notices => {
     const container = document.getElementById('homeNoticeContainer');
-    if (!container) return;
-    if (!notices || notices.length === 0) {
+    if (!container || !Array.isArray(notices)) return;
+    if (notices.length === 0) {
       container.innerHTML = '<div style="text-align:center; padding:30px 0; color:var(--stone); grid-column:1/-1;">등록된 공지사항이 없습니다.</div>';
       return;
     }
     container.innerHTML = notices.map(n => `
       <article class="notice-card">
-        <div class="notice-card-date">📢 ${n.date || ''}</div>
-        <h3 class="notice-card-title">${n.title || ''}</h3>
-        <p class="notice-card-content">${n.content || ''}</p>
+        <div class="notice-card-date">📢 ${escapeHtml(n.date)}</div>
+        <h3 class="notice-card-title">${escapeHtml(n.title)}</h3>
+        <p class="notice-card-content">${escapeHtml(n.content)}</p>
       </article>
     `).join('');
   })
-  .catch(err => console.warn('공지사항 로드 실패:', err));
+  .catch(() => {});
 
-// 2. 월별 성구 자동 변경 (Monthly Seasonal Scripture)
+// 2. 대표 성구 동기화 (JSON 미설정 시 월별 성구 사용)
 const monthlyVerses = {
   1: { text: "보라 내가 새 일을 행하리니 이제 나타낼 것이라", cite: "이사야 43:19 (1월 신년 말씀)" },
   2: { text: "무엇보다 서로 뜨겁게 사랑할지니 사랑은 허다한 죄를 덮느니라", cite: "베드로전서 4:8 (2월 사랑의 말씀)" },
@@ -238,26 +312,20 @@ const currentMonth = new Date().getMonth() + 1;
 const defaultMonthVerse = monthlyVerses[currentMonth] || monthlyVerses[1];
 
 fetch('data/notices.json?v=' + Date.now())
-  .then(res => res.json())
+  .then(res => res.ok ? res.json() : Promise.reject(res.status))
   .then(data => {
     const vText = document.getElementById('homeVerseText');
     const vCite = document.getElementById('homeVerseCite');
+    if (!vText || !vCite) return;
     if (data && data.featured_verse && data.featured_verse.text) {
-      vText.innerHTML = `"${data.featured_verse.text}"`;
-      vCite.textContent = data.featured_verse.cite;
+      vText.textContent = `"${data.featured_verse.text.replace(/^"|"$/g, '')}"`;
+      vCite.textContent = data.featured_verse.cite || '';
     } else if (defaultMonthVerse) {
-      vText.innerHTML = `"${defaultMonthVerse.text}"`;
+      vText.textContent = `"${defaultMonthVerse.text}"`;
       vCite.textContent = defaultMonthVerse.cite;
     }
   })
-  .catch(() => {
-    const vText = document.getElementById('homeVerseText');
-    const vCite = document.getElementById('homeVerseCite');
-    if (defaultMonthVerse) {
-      vText.innerHTML = `"${defaultMonthVerse.text}"`;
-      vCite.textContent = defaultMonthVerse.cite;
-    }
-  });
+  .catch(() => {});
 </script>
 </body>
 </html>

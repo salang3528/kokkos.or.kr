@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>갤러리 | 일동성서교회</title>
+<meta name="description" content="일동성서교회의 함께한 소중한 순간들을 날짜별로 기록한 행사 갤러리입니다.">
+<link rel="canonical" href="https://kokkos.or.kr/gallery.html">
+<meta property="og:site_name" content="일동성서교회">
+<meta property="og:title" content="갤러리 | 일동성서교회">
+<meta property="og:description" content="일동성서교회의 함께한 소중한 순간들을 날짜별로 기록합니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kokkos.or.kr/gallery.html">
+<meta property="og:image" content="https://kokkos.or.kr/images/favicon.jpg">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">본문 바로가기</a>
+
+<header>
+  <nav class="nav">
+    <a href="index.html" class="brand"><small>ILDONG BIBLE CHURCH</small>일동성서교회</a>
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="about.html">소개</a></li>
+      <li><a href="worship.html">예배안내</a></li>
+      <li><a href="sermons.html">말씀</a></li>
+      <li><a href="gallery.html">갤러리</a></li>
+      <li><a href="contact.html">오시는 길</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<!-- ===== Banner ===== -->
+<section class="page-banner">
+  <div class="eyebrow">GALLERY</div>
+  <h1>교회 행사 갤러리</h1>
+  <p class="subtitle">함께한 소중한 순간들을 날짜별로 기록합니다.</p>
+</section>
+
+<!-- ===== Gallery Section ===== -->
+<section class="fade-in-up visible">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center; margin:0 auto 20px;">
+      <div class="section-eyebrow">Gallery</div>
+      <h2 class="section-title">은혜로운 순간들</h2>
+      <p class="section-desc" style="margin:12px auto 0;">년·월·일별로 정돈된 일동성서교회 공동체 활동 기록입니다.</p>
+    </div>
+
+    <div class="gallery-quick-nav sticky-gallery-nav" id="stickyGalleryNav" style="display:none;">
+      <span class="nav-label">📅 월별 선택:</span>
+      <div class="nav-links" id="monthQuickLinks"></div>
+    </div>
+
+    <div class="smartphone-gallery-container" id="galleryContainer">
+      <div class="gallery-placeholder" style="padding:60px; text-align:center;">
+        📸 행사 사진을 불러오는 중입니다...
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 라이트박스 모달 -->
+<div id="galleryLightbox" class="gallery-lightbox" onclick="closeLightbox()" role="dialog" aria-modal="true" aria-label="사진 확대 보기">
+  <div class="gallery-lightbox-content" onclick="event.stopPropagation()">
+    <button type="button" class="gallery-lightbox-close" onclick="closeLightbox()" aria-label="닫기">&times;</button>
+
+    <div class="gallery-lightbox-stage">
+      <button type="button" class="lightbox-nav-btn prev-btn" onclick="changePhoto(-1)" aria-label="이전 사진">&#10094;</button>
+      <img id="lightboxImg" class="gallery-lightbox-img" src="" alt="확대 이미지">
+      <button type="button" class="lightbox-nav-btn next-btn" onclick="changePhoto(1)" aria-label="다음 사진">&#10095;</button>
+    </div>
+
+    <div class="gallery-lightbox-info">
+      <div class="lightbox-meta">
+        <span id="lightboxGroup" class="lightbox-group-tag"></span>
+        <span id="lightboxDate" class="lightbox-date-str"></span>
+        <span id="lightboxCounter" class="lightbox-counter"></span>
+      </div>
+      <h3 id="lightboxTitle" class="gallery-lightbox-title"></h3>
+      <div class="lightbox-actions">
+        <a id="lightboxDownloadBtn" href="" download class="lightbox-download-link">📥 이미지 다운로드</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand serif">일동성서교회</div>
+        <p>경기도 포천시 일동면 사리재길 9<br>(031) 532-3328<br>salang3528@gmail.com</p>
+        <div class="social-row">
+          <a href="https://youtube.com/channel/UCMCBR8DNIsTXQHA_6ApZpkQ" aria-label="일동성서교회 YouTube 채널" target="_blank" rel="noopener noreferrer">YT</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <a href="about.html">소개</a>
+        <a href="worship.html">예배안내</a>
+        <a href="sermons.html">말씀</a>
+        <a href="gallery.html">갤러리</a>
+        <a href="contact.html">오시는 길</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:0315323328">☎ (031) 532-3328</a>
+        <a href="mailto:salang3528@gmail.com">salang3528@gmail.com</a>
+        <a href="sitemap.xml">사이트맵</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 일동성서교회 Ildong Bible Church</span>
+      <span>경기도 포천시 일동면 사리재길 9</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function getKoreanWeekday(dateStr) {
+  const parts = String(dateStr || '').split('-').map(Number);
+  if (parts.length !== 3 || parts.some(isNaN)) return '';
+  const d = new Date(parts[0], parts[1] - 1, parts[2]);
+  const week = ['일', '월', '화', '수', '목', '금', '토'];
+  return `(${week[d.getDay()]})`;
+}
+
+let galleryData = [];
+let currentIndex = 0;
+
+function openLightbox(index) {
+  if (index < 0 || index >= galleryData.length) return;
+  currentIndex = index;
+  updateLightbox();
+  document.getElementById('galleryLightbox').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  document.getElementById('galleryLightbox').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function changePhoto(direction) {
+  if (!galleryData.length) return;
+  currentIndex = (currentIndex + direction + galleryData.length) % galleryData.length;
+  updateLightbox();
+}
+
+function updateLightbox() {
+  const photo = galleryData[currentIndex];
+  if (!photo) return;
+
+  const imgPath = `images/gallery/${photo.file}`;
+  const img = document.getElementById('lightboxImg');
+  img.src = imgPath;
+  img.alt = photo.title || '행사 사진';
+  document.getElementById('lightboxTitle').textContent = photo.title || '행사 사진';
+  document.getElementById('lightboxDate').textContent = photo.date || '';
+  document.getElementById('lightboxGroup').textContent = photo.group || '일반';
+  document.getElementById('lightboxCounter').textContent = `(${currentIndex + 1} / ${galleryData.length})`;
+  document.getElementById('lightboxDownloadBtn').href = imgPath;
+}
+
+function scrollToMonth(targetId) {
+  const target = document.getElementById(targetId);
+  if (!target) return;
+  const offset = 140;
+  const targetPos = target.getBoundingClientRect().top + window.pageYOffset - offset;
+  window.scrollTo({ top: targetPos, behavior: 'smooth' });
+}
+
+function highlightChip(el) {
+  document.querySelectorAll('.gallery-quick-nav .nav-chip').forEach(c => c.classList.remove('active'));
+  if (el) el.classList.add('active');
+}
+
+function renderTimelineGallery(items) {
+  const container = document.getElementById('galleryContainer');
+  const navBar = document.getElementById('stickyGalleryNav');
+  const quickLinks = document.getElementById('monthQuickLinks');
+
+  if (!Array.isArray(items) || items.length === 0) {
+    container.innerHTML = '<div class="gallery-placeholder" style="padding:60px; text-align:center;">📸 등록된 행사 사진이 없습니다.</div>';
+    return;
+  }
+
+  galleryData = [...items].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+
+  const monthGroups = [];
+  const monthCounts = {};
+  const groupedByDate = {};
+
+  galleryData.forEach((photo, idx) => {
+    const dateStr = photo.date || '기타';
+    const ym = dateStr.length >= 7 ? dateStr.slice(0, 7) : '';
+    if (ym) {
+      if (!monthGroups.includes(ym)) monthGroups.push(ym);
+      monthCounts[ym] = (monthCounts[ym] || 0) + 1;
+    }
+    if (!groupedByDate[dateStr]) groupedByDate[dateStr] = [];
+    groupedByDate[dateStr].push({ photo, idx });
+  });
+
+  if (monthGroups.length > 0 && navBar && quickLinks) {
+    navBar.style.display = 'flex';
+    quickLinks.innerHTML = `
+      <a href="#main" class="nav-chip" onclick="scrollToMonth('main'); return false;">🔝 최상단</a>
+      <a href="#galleryContainer" class="nav-chip active" onclick="highlightChip(this); scrollToMonth('galleryContainer'); return false;">전체 보기</a>
+      ${monthGroups.map(ym => {
+        const [y, m] = ym.split('-');
+        return `<a href="#month-${escapeHtml(ym)}" class="nav-chip month-chip" data-month="month-${escapeHtml(ym)}" onclick="highlightChip(this); scrollToMonth('month-${escapeHtml(ym)}'); return false;">${escapeHtml(y)}년 ${parseInt(m, 10)}월</a>`;
+      }).join('')}
+    `;
+  }
+
+  let html = '';
+  let currentMonth = '';
+
+  Object.keys(groupedByDate).forEach(dateStr => {
+    const entries = groupedByDate[dateStr];
+    const ym = dateStr.length >= 7 ? dateStr.slice(0, 7) : '';
+    const year = dateStr.length >= 4 ? dateStr.slice(0, 4) : '';
+    const month = dateStr.length >= 7 ? parseInt(dateStr.slice(5, 7), 10) : '';
+    const day = dateStr.length >= 10 ? parseInt(dateStr.slice(8, 10), 10) : '';
+    const weekday = getKoreanWeekday(dateStr);
+
+    if (ym && ym !== currentMonth) {
+      currentMonth = ym;
+      html += `
+        <div id="month-${escapeHtml(ym)}" class="gallery-month-header">
+          <h3>${escapeHtml(year)}년 ${month}월</h3>
+          <span class="month-count">${monthCounts[ym]}장의 사진</span>
+        </div>
+      `;
+    }
+
+    const firstGroup = entries[0] && entries[0].photo.group ? `<span class="day-group-badge">${escapeHtml(entries[0].photo.group)}</span>` : '';
+    html += `
+      <div class="gallery-day-header">
+        <span class="day-icon">🗓️</span>
+        <span class="day-date">${month ? `${month}월 ${day}일 ${weekday}` : escapeHtml(dateStr)}</span>
+        ${firstGroup}
+      </div>
+      <div class="gallery-day-grid">
+        ${entries.map(({ photo, idx }) => `
+          <div class="smartphone-photo-card" onclick="openLightbox(${idx})" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(${idx});}">
+            <div class="photo-img-wrap">
+              <img src="images/gallery/${escapeHtml(photo.file)}" alt="${escapeHtml(photo.title || '행사 사진')}" loading="lazy">
+              <div class="photo-overlay"><span class="zoom-icon">🔍 크게 보기</span></div>
+            </div>
+            <div class="photo-info">
+              <div class="photo-title">${escapeHtml(photo.title || '행사 사진')}</div>
+              <div class="photo-sub">
+                <span class="photo-tag">${escapeHtml(photo.group || '일반')}</span>
+                <span class="photo-date">${escapeHtml(photo.date || '')}</span>
+              </div>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  });
+
+  container.innerHTML = html;
+}
+
+window.addEventListener('scroll', () => {
+  const monthHeaders = document.querySelectorAll('.gallery-month-header');
+  const scrollPos = window.pageYOffset + 160;
+  monthHeaders.forEach(header => {
+    const id = header.getAttribute('id');
+    if (scrollPos >= header.offsetTop) {
+      const activeChip = document.querySelector(`.nav-chip[data-month="${id}"]`);
+      if (activeChip) highlightChip(activeChip);
+    }
+  });
+}, { passive: true });
+
+let touchStartX = 0;
+const lightboxEl = document.getElementById('galleryLightbox');
+lightboxEl.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+lightboxEl.addEventListener('touchend', e => {
+  const diff = e.changedTouches[0].screenX - touchStartX;
+  if (Math.abs(diff) > 50) changePhoto(diff < 0 ? 1 : -1);
+}, { passive: true });
+
+document.addEventListener('keydown', e => {
+  if (!lightboxEl.classList.contains('active')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') changePhoto(-1);
+  if (e.key === 'ArrowRight') changePhoto(1);
+});
+
+fetch('data/gallery.json?v=' + Date.now())
+  .then(res => res.ok ? res.json() : Promise.reject(res.status))
+  .then(renderTimelineGallery)
+  .catch(() => {
+    document.getElementById('galleryContainer').innerHTML = '<div class="gallery-placeholder" style="padding:60px; text-align:center;">갤러리 사진을 불러오지 못했습니다.</div>';
+  });
+</script>
+</body>
+</html>

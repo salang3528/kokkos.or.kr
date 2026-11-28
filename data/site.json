@@ -2,7 +2,7 @@
     "brand": {
         "name_ko": "일동성서교회",
         "name_en": "ILDONG BIBLE CHURCH",
-        "favicon": "images\/favicon.jpg"
+        "favicon": "favicon.ico"
     },
     "seo": {
         "default_title": "일동성서교회",
@@ -11,37 +11,37 @@
     "nav": [
         {
             "label": "소개",
-            "link": "about.php"
+            "link": "about.html"
         },
         {
             "label": "예배안내",
-            "link": "worship.php"
+            "link": "worship.html"
         },
         {
             "label": "말씀",
-            "link": "sermons.php"
+            "link": "sermons.html"
         },
         {
             "label": "갤러리",
-            "link": "gallery.php"
+            "link": "gallery.html"
         },
         {
             "label": "오시는 길",
-            "link": "contact.php"
+            "link": "contact.html"
         }
     ],
     "footer": {
         "brand": "일동성서교회",
-        "info_html": "경기도 포천시 일동면 사리재길 9<br>(031) 532-3288<br>salang3528@gmail.com",
+        "info_html": "경기도 포천시 일동면 사리재길 9<br>(031) 532-3328<br>salang3528@gmail.com",
         "address": "경기도 포천시 일동면 사리재길 9",
-        "phone": "010-7591-9191",
+        "phone": "(031) 532-3328",
         "email": "salang3528@gmail.com",
-        "copyright": "© 2025 일동성서교회 Ildong Bible Church",
-        "show_admin_link": "1"
+        "copyright": "© 2026 일동성서교회 Ildong Bible Church",
+        "show_admin_link": "0"
     },
     "social": {
         "instagram": "",
-        "youtube": "https:\/\/youtube.com\/channel\/UCMCBR8DNIsTXQHA_6ApZpkQ?si=kL893ai7HTGKmlgC",
+        "youtube": "https://youtube.com/channel/UCMCBR8DNIsTXQHA_6ApZpkQ",
         "facebook": ""
     },
     "pages": {

@@ -24,7 +24,8 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ---- Active nav link ---- */
-  const currentFile = location.pathname.split('/').pop() || 'index.html';
+  const rawFile = location.pathname.split('/').pop() || 'index.html';
+  const currentFile = rawFile.includes('.') ? rawFile : `${rawFile}.html`;
   document.querySelectorAll('.nav-links a').forEach(a => {
     const href = a.getAttribute('href');
     if (href === currentFile) a.classList.add('active');
