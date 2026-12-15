@@ -379,6 +379,7 @@ section{padding:80px 0;}
   display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-top:40px;
 }
 .audio-sermon-card{
+  display:flex;flex-direction:column;
   background:var(--paper-card);border:1px solid var(--line);
   border-radius:8px;padding:26px;box-shadow:var(--shadow-sm);
   transition:transform .2s,box-shadow .2s;
@@ -388,6 +389,7 @@ section{padding:80px 0;}
 }
 .audio-sermon-meta{
   display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;font-size:13px;
+  color:var(--stone);
 }
 .audio-service-badge{
   background:var(--ember);color:#fff;padding:3px 9px;border-radius:4px;
@@ -396,17 +398,64 @@ section{padding:80px 0;}
 .audio-sermon-date{color:var(--stone);font-size:12.5px;}
 .audio-sermon-title{
   font-family:'S-CoreDream','Pretendard',sans-serif;font-size:19px;font-weight:700;
-  color:var(--text-dark);margin-bottom:8px;line-height:1.4;letter-spacing:-0.02em;
+  color:var(--text-dark);margin-bottom:10px;line-height:1.4;letter-spacing:-0.02em;
+}
+.audio-sermon-scripture-row{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
+  margin-bottom:12px;
 }
 .audio-sermon-scripture{
-  font-size:13.5px;color:var(--moss);margin-bottom:12px;font-weight:600;
-  display:flex;align-items:center;gap:5px;
+  font-size:13.5px;color:var(--moss);font-weight:600;
+  display:flex;align-items:center;gap:5px;line-height:1.45;
+}
+.scripture-toggle-btn{
+  background:var(--paper-dim);border:1px solid var(--line-strong);color:var(--moss);
+  font-family:inherit;font-size:12px;font-weight:600;
+  padding:3px 10px;border-radius:999px;cursor:pointer;
+  transition:background .15s,color .15s,border-color .15s;
+  white-space:nowrap;
+}
+.scripture-toggle-btn:hover,
+.scripture-toggle-btn[aria-expanded="true"]{
+  background:var(--moss);border-color:var(--moss);color:#fff;
+}
+.scripture-passage{
+  display:none;
+  background:var(--paper-dim);border-left:3px solid var(--moss);
+  border-radius:6px;padding:12px 14px;margin-bottom:14px;
+  font-size:13px;line-height:1.75;color:var(--text-dark);
+  max-height:220px;overflow-y:auto;
+}
+.scripture-passage.open{display:block;}
+.scripture-verse-line{margin-bottom:6px;}
+.scripture-verse-line:last-child{margin-bottom:0;}
+.scripture-verse-num{
+  display:inline-block;min-width:18px;font-weight:700;color:var(--ember-dark);margin-right:4px;
 }
 .audio-sermon-desc{
-  font-size:14px;color:var(--stone);line-height:1.75;margin-bottom:14px;white-space:pre-line;
+  font-size:14px;color:var(--stone);line-height:1.75;margin-bottom:18px;white-space:pre-line;
 }
+.audio-sermon-list{
+  list-style:none;margin:0 0 18px;padding:0;
+  font-size:14px;color:var(--stone);line-height:1.7;
+}
+.audio-sermon-list li{
+  position:relative;padding-left:14px;margin-bottom:5px;
+}
+.audio-sermon-list li:last-child{margin-bottom:0;}
+.audio-sermon-list li::before{
+  content:'·';position:absolute;left:2px;top:0;color:var(--ember);font-weight:800;
+}
+.audio-sermon-list li.list-heading{
+  padding-left:0;font-size:12.5px;font-weight:700;color:var(--text-muted);margin-bottom:6px;
+}
+.audio-sermon-list li.list-heading::before{content:none;}
 .audio-player-wrapper{
-  background:var(--paper-dim);border-radius:6px;padding:12px 14px;margin-top:10px;
+  background:var(--paper-dim);border-radius:6px;padding:12px 14px;margin-top:auto;
+}
+.audio-player-empty{
+  font-size:12.5px;color:var(--stone);background:var(--paper-dim);
+  border-radius:6px;padding:12px 14px;margin-top:auto;text-align:center;
 }
 .audio-player-wrapper audio{width:100%;height:36px;display:block;}
 
